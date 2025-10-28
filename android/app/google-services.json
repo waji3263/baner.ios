@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "24728393318",
+    "project_id": "banner-18eed",
+    "storage_bucket": "banner-18eed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24728393318:android:316502b0477ad5b92fffa7",
+        "android_client_info": {
+          "package_name": "com.banner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6DWzJoI03MzB4N49kYrd0EfFp_KNaBgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24728393318:android:fdba658ac6b9388f2fffa7",
+        "android_client_info": {
+          "package_name": "com.banner.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6DWzJoI03MzB4N49kYrd0EfFp_KNaBgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

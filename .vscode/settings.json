@@ -1,0 +1,23 @@
+{
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#314d6b",
+    "activityBar.background": "#314d6b",
+    "activityBar.foreground": "#e7e7e7",
+    "activityBar.inactiveForeground": "#e7e7e799",
+    "activityBarBadge.background": "#160a10",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "commandCenter.border": "#e7e7e799",
+    "sash.hoverBorder": "#314d6b",
+    "statusBar.background": "#213448",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBarItem.hoverBackground": "#314d6b",
+    "statusBarItem.remoteBackground": "#213448",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "titleBar.activeBackground": "#213448",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#21344899",
+    "titleBar.inactiveForeground": "#e7e7e799"
+  },
+  "peacock.color": "#213448"
+}
